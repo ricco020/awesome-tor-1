@@ -138,6 +138,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Webtunnel](https://blog.torproject.org/introducing-webtunnel-evading-censorship-by-hiding-in-plain-sight/) - A censorship-resistant pluggable transport designed to mimic encrypted web traffic (HTTPS) inspired by HTTPT.
 ## Learning Resources
 - [Onion Routing Anatomy (Anatomia di Tor)](https://github.com/aleff-github/onion-routing-anatomy) - Free, open-source technical book on Tor internals with 20 reproducible laboratories on a private network. Developed with substantial AI contributions under human direction, without independent expert review. Includes AI-translated editions, including Russian, not independently checked by native speakers.
+- [Tails Not Booting: Blue Background With No Welcome Screen](https://secure-os.org/articles/tails-not-booting/) - Troubleshooting guide for Tails start failures after the boot menu, with the boot options Tails documents per graphics card, how to add them in GRUB or SYSLINUX, and what to send to Tails support. Written with AI assistance and checked against the official Tails documentation, which it cites.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
